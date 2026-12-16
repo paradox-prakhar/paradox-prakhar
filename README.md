@@ -19,7 +19,7 @@
   <a href="https://www.instagram.com/_paradox_prakhar/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
-  <a href="https://github.com/paradox-prakhar/PORTFOLIO">
+  <a href="https://prakharraj.me/">
     <img src="https://img.shields.io/badge/Portfolio-7000FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
   </a>
   <img src="https://komarev.com/ghpvc/?username=paradox-prakhar&style=for-the-badge&color=bf91f3" alt="Profile Views" />
