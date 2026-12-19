@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f15b36f3d.gif" alt="coding animation" width="500" />
+  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="coding animation" width="500" />
 </div>
 
 <h1 align="center">
@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
   <a href="https://www.linkedin.com/in/prakhar-raj007/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="assets/linkedin.svg" alt="LinkedIn">
   </a>
   <a href="https://x.com/CHOTURAj007">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
@@ -86,13 +86,6 @@ These cards fetch real-time data directly from my repositories!
 ## 📊 Live GitHub Statistics
 
 <div align="center">
-  <!-- GitHub Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=paradox-prakhar&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=70a5fd&line=bf91f3&point=38bdae" alt="GitHub Activity Graph" />
-</div>
-
-<br>
-
-<div align="center">
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=paradox-prakhar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Prakhar's GitHub Stats" />
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paradox-prakhar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </div>
@@ -112,9 +105,8 @@ These cards fetch real-time data directly from my repositories!
 
 <br>
 
-<!-- Snake Animation -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/paradox-prakhar/paradox-prakhar/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <img src="assets/month.svg" alt="Daily GitHub contributions this month" />
 </div>
 
 <div align="center">
